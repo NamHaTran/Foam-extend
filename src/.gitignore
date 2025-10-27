@@ -1,0 +1,17 @@
+# OpenFOAM / build-related
+platforms/
+Make/
+*.o
+*.so
+*.dep
+*.log
+*.out
+
+# Editor / system
+*.swp
+*.swo
+*.bak
+*.tmp
+.vscode/
+.idea/
+.DS_Store

@@ -1,0 +1,5 @@
+TSincompressibleTwoPhaseInteractingMixture/incompressibleTwoPhaseInteractingMixture.C
+compressibleTurbulenceModels.C
+TSdriftFluxFoam.C
+
+EXE = $(FOAM_APPBIN)/TSdriftFluxFoam

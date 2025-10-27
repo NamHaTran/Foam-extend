@@ -1,0 +1,12 @@
+#!/bin/sh
+cd "${0%/*}" || exit                                # Run from this directory
+. ${WM_PROJECT_DIR:?}/wmake/scripts/AllwmakeParseArguments
+
+wmake $targetType TSsixDoFRigidBodyMotion
+wmake $targetType TSfvOptions
+wmake $targetType TSsixDoFRigidBodyState
+TSfunctionObjects/Allwmake $targetType $*
+wmake $targetType TSsampling
+wmake $targetType TSfvPatchFields
+
+#------------------------------------------------------------------------------

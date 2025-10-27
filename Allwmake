@@ -1,0 +1,24 @@
+#!/bin/sh
+cd "${0%/*}" || exit                                # Run from this directory
+. ${WM_PROJECT_DIR:?}/wmake/scripts/AllwmakeParseArguments
+echo ========================================
+echo Compile TSExtend libraries
+echo ========================================
+src/Allwmake $targetType $*
+
+echo ========================================
+echo Done TSExtend libraries
+echo ========================================
+
+echo ========================================
+echo Compile TSExtend applications
+echo ========================================
+applications/Allwmake $targetType $*
+
+echo ========================================
+echo Done TSExtend applications
+echo ========================================
+
+
+
+#------------------------------------------------------------------------------

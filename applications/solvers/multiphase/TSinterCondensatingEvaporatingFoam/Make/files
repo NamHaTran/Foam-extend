@@ -1,0 +1,4 @@
+derivedFvPatchFields/externalWallHeatFluxTemperatureMultiPhase/externalWallHeatFluxMultiPhaseTemperatureFvPatchScalarField.C
+TSinterCondensatingEvaporatingFoam.C
+
+EXE = $(FOAM_APPBIN)/TSinterCondensatingEvaporatingFoam

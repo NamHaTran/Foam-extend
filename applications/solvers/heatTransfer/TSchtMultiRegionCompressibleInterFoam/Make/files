@@ -1,0 +1,5 @@
+fluid/compressibleCourantNo.C
+solid/solidRegionDiffNo.C
+TSchtMultiRegionCompressibleInterFoam.C
+
+EXE = $(FOAM_APPBIN)/TSchtMultiRegionCompressibleInterFoam

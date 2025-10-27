@@ -1,0 +1,3 @@
+TSrhoPorousSimpleFoam.C
+
+EXE = $(FOAM_APPBIN)/TSrhoPorousSimpleFoam

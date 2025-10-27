@@ -1,0 +1,3 @@
+TSoverRhoPimpleDyMFoam.C
+
+EXE = $(FOAM_APPBIN)/TSoverRhoPimpleDyMFoam
